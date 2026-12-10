@@ -1,5 +1,5 @@
-aead.dev/minisign v0.3.0 h1:8Xafzy5PEVZqYDNP60yJHARlW1eOQtsKNp/Ph2c0vRA=
-aead.dev/minisign v0.3.0/go.mod h1:NLvG3Uoq3skkRMDuc3YHpWUTMTrSExqm+Ij73W13F6Y=
+aead.dev/minisign v0.4.0 h1:MVakwq8IVnEDCSBNNyRBD/prP8aXL8zGe/OlNVkVoyM=
+aead.dev/minisign v0.4.0/go.mod h1:Zv4NCjWb8KOUMZA+if+kQbNaaZUXiMZrbx3/j2L4msc=
 github.com/amnezia-vpn/amneziawg-go v0.2.13-0.20250623202557-6a7c878409f3 h1:gBsQFkxAPaJNOp7DgMTRvP75/uUvudXSGHPtw/Lg5jc=
 github.com/amnezia-vpn/amneziawg-go v0.2.13-0.20250623202557-6a7c878409f3/go.mod h1:5YeN1zLDj++iMpmXsxSTS06GrVMdqQyQx+Y/XvfTq3w=
 github.com/flynn/noise v1.1.0 h1:KjPQoQCEFdZDiP03phOvGi11+SVVhBG2wOWAorLsstg=

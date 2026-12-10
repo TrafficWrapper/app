@@ -5,7 +5,7 @@ go 1.27.0
 toolchain go1.27.1
 
 require (
-	aead.dev/minisign v0.3.0
+	aead.dev/minisign v0.4.0
 	github.com/amnezia-vpn/amneziawg-go v0.2.13-0.20250623202557-6a7c878409f3 // pinned commit 6a7c878409f32dc39a82bc597766c81304ab9840
 	github.com/flynn/noise v1.1.0
 	golang.org/x/crypto v0.57.0
